@@ -1,0 +1,29 @@
+name: flutter_categories_clean_app
+description: Offline-First Clean Architecture Flutter app with Dual Local Storage (Drift & Hive), Network Monitoring, and GetX + Dio.
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  get: ^4.6.6
+  get_storage: ^2.1.1
+  drift: ^2.22.0
+  drift_flutter: ^0.2.4
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  drift_dev: ^2.22.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
