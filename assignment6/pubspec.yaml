@@ -1,0 +1,22 @@
+name: flutter_categories_clean_app
+description: Clean Architecture Flutter app connected to live ASP.NET Core API using Dio, Interceptors, GetStorage, and GetX.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  get: ^4.6.6
+  get_storage: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
